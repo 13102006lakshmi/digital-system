@@ -1,0 +1,10 @@
+A = int(input("Enter A (0 or 1): "))
+B = int(input("Enter B (0 or 1): "))
+
+print("AND  =", A & B)
+print("OR   =", A | B)
+print("NOT A=", 1 - A)
+print("NOT B=", 1 - B)
+print("XOR  =", A ^ B)
+print("NAND =", 1 - (A & B))
+print("NOR  =", 1 - (A | B))
